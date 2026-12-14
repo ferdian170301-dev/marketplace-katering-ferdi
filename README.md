@@ -1,4 +1,4 @@
-# RasaKantor — Marketplace Katering Kantor (PHP Laravel)
+# RasaKantor  Marketplace Katering Kantor (PHP Laravel)
 
 Aplikasi web **Marketplace Katering** berbasis **PHP Laravel 11** (native MVC tanpa Filament atau *CRUD builder*) yang menghubungkan perusahaan katering (*Merchant*) dengan perusahaan/kantor (*Customer*) untuk kebutuhan makan siang karyawan.
 
