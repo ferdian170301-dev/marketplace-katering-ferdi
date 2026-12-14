@@ -54,5 +54,6 @@ Aplikasi web **Marketplace Katering** berbasis **PHP Laravel 11** (native MVC ta
    Lalu buka `http://127.0.0.1:8000` di browser.
 
 ## Akun Demo Pengujian
+- **http://127.0.0.1:8000/akses-portal/
 - **Portal Kantor (Customer):** `kantor@rasakantor.test` / `password123`
 - **Portal Katering (Merchant):** `merchant@rasakantor.test` / `password123`
